@@ -10,7 +10,7 @@ I love to create and make: fiction, art, essays, code. This is where the code li
 
 **[A tiny Tokyo for the Sidephone](https://github.com/griffscode/sidephone-tokyo-workshop).** A home screen with a city behind the clock. There's a train. It serves no purpose whatsoever.
 
-**[What should he wear?](https://thisisnotcontent.com/workshop/what-to-wear/)** Set the weather and dress the little guy. He'll tell you if it works.
+**[How I Overcame an Existential Crisis of Identity - One Outfit at a Time](https://thisisnotcontent.com/workshop/what-to-wear/).** Set the weather and dress the little guy. He'll tell you if it works, and he swears.
 
 ### Who did what
 

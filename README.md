@@ -1,4 +1,4 @@
-<img src="banner.svg" width="100%" alt="Dawn behind Mount Fuji and the Tokyo skyline. Someone in a beanie and headphones sits with an iPod, watching a train go by.">
+<img src="banner.svg" width="100%" alt="Dawn behind Mount Fuji and the Tokyo skyline. Someone in a beanie sits with an iPod and small in-ears, watching a train go by.">
 
 # Creating, breaking, remaking.
 
